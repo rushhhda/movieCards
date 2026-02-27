@@ -1,0 +1,45 @@
+body {
+  background-color: rgba(0, 0, 0, 0.9);
+  color: white;
+}
+#parent {
+  display: flex;
+  flex-wrap: wrap;
+  height: 100vh;
+  width: 100vw;
+  gap: 20px;
+  justify-content: center;
+}
+.card {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  height: 65%;
+  width: 25%;
+  padding: 10px;
+  background-color: black;
+  border-radius: 12px;
+}
+button {
+  background-color: red;
+  color: white;
+  width: 90%;
+  padding: 10px;
+  margin: 10px;
+  border-radius: 10px;
+}
+img {
+  height: 60%;
+  padding: 0px;
+  border-radius: 12px;
+}
+h1 {
+  text-align: center;
+  height: 60px;
+  padding: 0px;
+  margin: 5px 0px;
+}
+.card:hover {
+  transform: translateY(-10px) scale(1.05);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.5);
+}

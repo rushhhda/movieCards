@@ -1,0 +1,45 @@
+/* Remove default margin & padding */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Set full height */
+html,
+body {
+  height: 100%;
+  width: 100%;
+}
+
+/* Remove default font styling */
+body {
+  font-family: sans-serif;
+  line-height: 1.5;
+}
+
+/* Remove list styles */
+ul,
+ol {
+  list-style: none;
+}
+
+/* Remove link styling */
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* Remove button styling */
+button {
+  border: none;
+  background: none;
+  cursor: pointer;
+  font: inherit;
+}
+
+/* Make images responsive */
+img {
+  max-width: 100%;
+  display: block;
+}
